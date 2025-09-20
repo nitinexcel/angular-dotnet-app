@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Angular / Node
+node_modules/
+dist/
+ClientApp/dist/
+ClientApp/node_modules/
+
+# Visual Studio
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
